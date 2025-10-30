@@ -1,0 +1,17 @@
+Hello — this is a sample text file.
+
+It contains a few lines to demonstrate basic text extraction by the Document Parsing Module.
+
+Date: 2025-10-29
+Author: Shariq Nabi
+
+---
+
+Here’s a short table-like structure for testing line-based parsing:
+
+Name    Age    City
+Alice   29     London
+Bob     34     Dubai
+Charlie 22     New York
+
+End of sample.
